@@ -1,16 +1,16 @@
 TABLE GMAXF(YYY,CCCRRRAAA,FFF)  'Maximum fuel use (GJ) per year'                                                                                                                                               
                                                                         STRAW           WOOD      WOODWASTE BIOGAS         OTHERGAS   RETORTGAS SHALE    COAL PEAT     NATGAS WOODCHIPS        WOODPELLETS     
-2016.DENMARK                                                            93804303.9755   211677970 5588136   40193869.5249                                                     2893492767.2     731390134.831333
-2016.GERMANY                                                            1020938761.4351 513307043 148002229 257187105.5387                                                    12606502422.85   2226187445.976  
-2016.ESTONIA                                                            46954053.2735   39572110  7509921   4722004.5785                        92988000 eps  4550000         930616790.6      158493810.356334
-2016.LATVIA                                                             94651710.0556   69203999  1077317   7373506.1176                                                      1346464828.45    236590336.761334
-2016.LITHUANIA                                                          129089272.7883  46599840  1706717   13396211.4011                                                     1248805983.6     162615973.047666
-2016.NETHERLANDS                                                        178178229.4143  6984583   33964401  107306169.0948                                                    1252542108.65    137847929.805333
-2016.POLAND                                                             408774145.8347  251337100 52638061  106633628.2096                                                    6857966811.15    1023281716.97967
-2016.FINLAND                                                            4437024.9371    367696469 57599616  17990181.8675  7322400                                            8632576724.8     1431688387.47166
-2016.SWEDEN                                                             59500889.2895   435794800 16271873  28013157.6054  8589600                                            9756803969.15    1521807110.209  
-2016.UNITED_KINGDOM                                                     2487179917.3285 63012261  60939481  208572176.7846                                                    6598961797.75    417262880.819333
-2016.NORWAY                                                             24307096.2685   69586937  18357256  18125130.7649  12999.9996                                         926707467.7      296049468.369   
+2016.DENMARK                                                            29037390        4461035.5           40193869.5249                                                     4461035.5        4461035.5       
+2016.GERMANY                                                            1020938761.4351                     257187105.5387                                                    12606502422.85   2226187445.976  
+2016.ESTONIA                                                            46954053.2735                       4722004.5785                        92988000 eps  4550000         930616790.6      158493810.356334
+2016.LATVIA                                                             94651710.0556                       7373506.1176                                                      1346464828.45    236590336.761334
+2016.LITHUANIA                                                          129089272.7883                      13396211.4011                                                     1248805983.6     162615973.047666
+2016.NETHERLANDS                                                        178178229.4143                      107306169.0948                                                    1252542108.65    137847929.805333
+2016.POLAND                                                             408774145.8347                      106633628.2096                                                    6857966811.15    1023281716.97967
+2016.FINLAND                                                            4437024.9371                        17990181.8675  7322400                                            8632576724.8     1431688387.47166
+2016.SWEDEN                                                             20078430        135564350           28013157.6054  8589600                                            135564350        135564350       
+2016.UNITED_KINGDOM                                                     71334410        21677940            208572176.7846                                                    21677940         21677940        
+2016.NORWAY                                                             5923942         30074865            18125130.7649  12999.9996                                         30074865         30074865        
 2016.BELGIUM                                                            178178229.4143                      107306169.0948                                                    1252542108.65    137847929.805333
 2016.FRANCE                                                             1020938761.4351                     257187105.5387                                                    12606502422.85   2226187445.976  
 2016.ITALY                                                              1020938761.4351                     257187105.5387                                                    12606502422.85   2226187445.976  
@@ -183,43 +183,12 @@ GMAXF(Y,CCCRRRAAA,'BIOGAS')=GMAXF('2016',CCCRRRAAA,'BIOGAS');
 GMAXF(Y,CCCRRRAAA,'OTHERGAS')=GMAXF('2016',CCCRRRAAA,'OTHERGAS');                                                                                                                                              
 GMAXF(Y,CCCRRRAAA,'COAL')=GMAXF('2016',CCCRRRAAA,'COAL');                                                                                                                                                      
 GMAXF(Y,CCCRRRAAA,'WOODCHIPS')=GMAXF('2016',CCCRRRAAA,'WOODCHIPS');                                                                                                                                            
-GMAXF(Y,CCCRRRAAA,'WOODPELLETS')=GMAXF('2016',CCCRRRAAA,'WOODPELLETS');   
-
-
-$ifi not %hydrogen%==yes $goto no_hydrogen_addon
-*IK add on limiting on three countries import of hydrogen
-*Import from Tunisia 2030 2040 2050, 70, 150, 375 TWh
-GMAXF('2025','ITALY','IMPORT_H2')=EPS; 
-GMAXF('2030','ITALY','IMPORT_H2')=252000000;
-GMAXF('2035','ITALY','IMPORT_H2')=390000000;
-GMAXF('2040','ITALY','IMPORT_H2')=540000000;
-GMAXF('2045','ITALY','IMPORT_H2')=945000000;
-GMAXF('2050','ITALY','IMPORT_H2')=1350000000;
-
-*Import from Marocco 2030 2040 2050, 0, 46, 115 TWh
-
-GMAXF('2025','SPAIN','IMPORT_H2')=EPS; 
-GMAXF('2030','SPAIN','IMPORT_H2')=EPS;
-GMAXF('2035','SPAIN','IMPORT_H2')=82800000;
-GMAXF('2040','SPAIN','IMPORT_H2')=165600000;
-GMAXF('2045','SPAIN','IMPORT_H2')=289500000;
-GMAXF('2050','SPAIN','IMPORT_H2')=414000000;
-
-
-*Import from Ukraine through Hungary 2030 2040 2050, 12, 50, 100 TWh
-
-GMAXF('2025','CZECH_REPUBLIC','IMPORT_H2')=EPS; 
-GMAXF('2030','CZECH_REPUBLIC','IMPORT_H2')=43200000;
-GMAXF('2035','CZECH_REPUBLIC','IMPORT_H2')=111600000;
-GMAXF('2040','CZECH_REPUBLIC','IMPORT_H2')=180000000;
-GMAXF('2045','CZECH_REPUBLIC','IMPORT_H2')=270000000;
-GMAXF('2050','CZECH_REPUBLIC','IMPORT_H2')=360000000;
-                                                                                                                                                                                             
-$label no_hydrogen_addon                                                                                                                                                               
+GMAXF(Y,CCCRRRAAA,'WOODPELLETS')=GMAXF('2016',CCCRRRAAA,'WOODPELLETS');                                                                                                                                        
+                                                                                                                                                                                                               
 *Removing not needed data if stepwiseprice addon is activated                                                                                                                                                  
 $ifi %STEPWISEPRICE%==yes GMAXF(Y,CCCRRRAAA,STEPWISEPRICE_FFF)=0;                                                                                                                                              
                                                                                                                                                                                                                
-                                                                                                                                                                                                               
+$ifi %baloptgasbridge%==yes GMAXF(Y,CCCRRRAAA,'BIOGAS')=EPS;                                                                                                                                                   
                                                                                                                                                                                                                
                                                                                                                                                                                                                
                                                                                                                                                                                                                

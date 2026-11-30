@@ -1,14 +1,14 @@
-* File FDATA.inc                                                                                                                                             
-                                                                                                                                                             
-* This file is part of the Balmorel model, version 2.11 Alpha (April 2004).                                                                                  
-* For CO2 see http://acm.eionet.europa.eu/docs/ETCACC_TechnPaper_2003_10_CO2_EF_fuels.pdf                                                                    
-*------------------------------------------------------------------------------                                                                              
-                                                                                                                                                             
-* PARAMETER FDATA contains information about emission characteristics of fuels.                                                                              
-                                                                                                                                                             
-* In addition it contains a name (FDACRONYM) for the fuel, note that this must be as an ACRONYM previously.                                                  
-* Presnetly it also contains a numerical code identication of the individual fuels,                                                                          
-* however, this may become invalid, so you shold use only the FDACRONYM.                                                                                     
+* File FDATA.inc                                                                                                                                                         
+                                                                                                                                                                         
+* This file is part of the Balmorel model, version 2.11 Alpha (April 2004).                                                                                              
+* For CO2 see http://acm.eionet.europa.eu/docs/ETCACC_TechnPaper_2003_10_CO2_EF_fuels.pdf                                                                                
+*------------------------------------------------------------------------------                                                                                          
+                                                                                                                                                                         
+* PARAMETER FDATA contains information about emission characteristics of fuels.                                                                                          
+                                                                                                                                                                         
+* In addition it contains a name (FDACRONYM) for the fuel, note that this must be as an ACRONYM previously.                                                              
+* Presnetly it also contains a numerical code identication of the individual fuels,                                                                                      
+* however, this may become invalid, so you shold use only the FDACRONYM.                                                                                                 
 * added biomass fuel emission factors using the 'Emission Factors for Greenhouse Gas Inventories' from epa.gov                                                           
                                                                                                                                                                          
 TABLE FDATA(FFF,FDATASET)   'Fuel specific values'                                                                                                                       
@@ -53,4 +53,4 @@ LPG_EXETS                                                                       
 HEAVYFUELOIL_EXETS                                                                                             HEAVYFUELOIL_EXETS 35                         0           
 COKE                                                                                                           COKE               36   106       1.428 0.003 0           
 RETORTGAS                                                                                                      RETORTGAS          37   56.8      0     0.001 0           
-;                                                                                                                                                            
+;                                                                                                                                                                        
