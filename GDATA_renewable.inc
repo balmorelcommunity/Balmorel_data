@@ -101,3 +101,111 @@ GNR_PV-Utility_scale_tracking_RG1_Y-2050        GSOLE    SUN               1    
 GNR_PV-Utility_scale_tracking_RG2_Y-2050        GSOLE    SUN               1                        0.329567    8.474576    0.000000                   2050       30.0           1     2059.0                                                                                                                                                                                                                                             1.00                                                                                                                                 SOLARPV            RG2        1                  
 GNR_PV-Utility_scale_tracking_RG3_Y-2050        GSOLE    SUN               1                        0.329567    8.474576    0.000000                   2050       30.0           1     2059.0                                                                                                                                                                                                                                             1.00                                                                                                                                 SOLARPV            RG3        1                  
 ;
+
+* Dec 2026, Balthub2: the costs above follow the DEA catalogue converted with x 0.944 (EU HICP 2016/2020), so they are EUR2016.
+* The model reads every input as EUR2012 (OMONEY.inc), so they are converted here with / 1.022 (EU HICP 2016/2012, as in OMONEY.inc).
+* Remove this block when the inputs move to EUR2016 (Balmorel_data #51, OMONEY 1).
+SET GRENEW_EUR2016(GGG) 'Technologies of GDATA_renewable.inc (costs given in EUR2016)'
+/
+  GNR_WT_WIND_ONS_Existing_RG1
+  GNR_WT_WIND_ONS_Existing_RG2
+  GNR_WT_WIND_ONS_Existing_RG3
+  GNR_WT_WIND_OFF_Existing_RG1
+  GNR_WT_WIND_OFF_Existing_RG2
+  GNR_WT_WIND_OFF_Existing_RG3
+  GNR_WT-SP199-HH150_ONS_RG1_Y-2020
+  GNR_WT-SP199-HH150_ONS_RG2_Y-2020
+  GNR_WT-SP199-HH150_ONS_RG3_Y-2020
+  GNR_WT-SP199-HH150_ONS_RG1_Y-2030
+  GNR_WT-SP199-HH150_ONS_RG2_Y-2030
+  GNR_WT-SP199-HH150_ONS_RG3_Y-2030
+  GNR_WT-SP199-HH150_ONS_RG1_Y-2040
+  GNR_WT-SP199-HH150_ONS_RG2_Y-2040
+  GNR_WT-SP199-HH150_ONS_RG3_Y-2040
+  GNR_WT-SP199-HH150_ONS_RG1_Y-2050
+  GNR_WT-SP199-HH150_ONS_RG2_Y-2050
+  GNR_WT-SP199-HH150_ONS_RG3_Y-2050
+  GNR_WT-SP277-HH100_ONS_RG1_Y-2020
+  GNR_WT-SP277-HH100_ONS_RG2_Y-2020
+  GNR_WT-SP277-HH100_ONS_RG3_Y-2020
+  GNR_WT-SP277-HH100_ONS_RG1_Y-2030
+  GNR_WT-SP277-HH100_ONS_RG2_Y-2030
+  GNR_WT-SP277-HH100_ONS_RG3_Y-2030
+  GNR_WT-SP277-HH100_ONS_RG1_Y-2040
+  GNR_WT-SP277-HH100_ONS_RG2_Y-2040
+  GNR_WT-SP277-HH100_ONS_RG3_Y-2040
+  GNR_WT-SP277-HH100_ONS_RG1_Y-2050
+  GNR_WT-SP277-HH100_ONS_RG2_Y-2050
+  GNR_WT-SP277-HH100_ONS_RG3_Y-2050
+  GNR_WT-SP199-HH100_ONS_RG1_Y-2020
+  GNR_WT-SP199-HH100_ONS_RG2_Y-2020
+  GNR_WT-SP199-HH100_ONS_RG3_Y-2020
+  GNR_WT-SP199-HH100_ONS_RG1_Y-2030
+  GNR_WT-SP199-HH100_ONS_RG2_Y-2030
+  GNR_WT-SP199-HH100_ONS_RG3_Y-2030
+  GNR_WT-SP199-HH100_ONS_RG1_Y-2040
+  GNR_WT-SP199-HH100_ONS_RG2_Y-2040
+  GNR_WT-SP199-HH100_ONS_RG3_Y-2040
+  GNR_WT-SP199-HH100_ONS_RG1_Y-2050
+  GNR_WT-SP199-HH100_ONS_RG2_Y-2050
+  GNR_WT-SP199-HH100_ONS_RG3_Y-2050
+  GNR_WT-SP316-HH155_OFF_bottom_fixed_RG1_Y-2020
+  GNR_WT-SP316-HH155_OFF_bottom_fixed_RG2_Y-2020
+  GNR_WT-SP316-HH155_OFF_bottom_fixed_RG3_Y-2020
+  GNR_WT-SP316-HH155_OFF_bottom_fixed_RG1_Y-2030
+  GNR_WT-SP316-HH155_OFF_bottom_fixed_RG2_Y-2030
+  GNR_WT-SP316-HH155_OFF_bottom_fixed_RG3_Y-2030
+  GNR_WT-SP316-HH155_OFF_bottom_fixed_RG1_Y-2040
+  GNR_WT-SP316-HH155_OFF_bottom_fixed_RG2_Y-2040
+  GNR_WT-SP316-HH155_OFF_bottom_fixed_RG3_Y-2040
+  GNR_WT-SP316-HH155_OFF_bottom_fixed_RG1_Y-2050
+  GNR_WT-SP316-HH155_OFF_bottom_fixed_RG2_Y-2050
+  GNR_WT-SP316-HH155_OFF_bottom_fixed_RG3_Y-2050
+  GNR_WT-SP370-HH155_OFF_bottom_fixed_RG1_Y-2020
+  GNR_WT-SP370-HH155_OFF_bottom_fixed_RG2_Y-2020
+  GNR_WT-SP370-HH155_OFF_bottom_fixed_RG3_Y-2020
+  GNR_WT-SP370-HH155_OFF_bottom_fixed_RG1_Y-2030
+  GNR_WT-SP370-HH155_OFF_bottom_fixed_RG2_Y-2030
+  GNR_WT-SP370-HH155_OFF_bottom_fixed_RG3_Y-2030
+  GNR_WT-SP370-HH155_OFF_bottom_fixed_RG1_Y-2040
+  GNR_WT-SP370-HH155_OFF_bottom_fixed_RG2_Y-2040
+  GNR_WT-SP370-HH155_OFF_bottom_fixed_RG3_Y-2040
+  GNR_WT-SP370-HH155_OFF_bottom_fixed_RG1_Y-2050
+  GNR_WT-SP370-HH155_OFF_bottom_fixed_RG2_Y-2050
+  GNR_WT-SP370-HH155_OFF_bottom_fixed_RG3_Y-2050
+  GNR_PV-Utility_scale_no_tracking_RG1_Y-2020
+  GNR_PV-Utility_scale_no_tracking_RG2_Y-2020
+  GNR_PV-Utility_scale_no_tracking_RG3_Y-2020
+  GNR_PV-Utility_scale_no_tracking_RG1_Existing
+  GNR_PV-Utility_scale_no_tracking_RG2_Existing
+  GNR_PV-Utility_scale_no_tracking_RG3_Existing
+  GNR_PV-Utility_scale_no_tracking_RG1_Y-2030
+  GNR_PV-Utility_scale_no_tracking_RG2_Y-2030
+  GNR_PV-Utility_scale_no_tracking_RG3_Y-2030
+  GNR_PV-Utility_scale_no_tracking_RG1_Y-2040
+  GNR_PV-Utility_scale_no_tracking_RG2_Y-2040
+  GNR_PV-Utility_scale_no_tracking_RG3_Y-2040
+  GNR_PV-Utility_scale_no_tracking_RG1_Y-2050
+  GNR_PV-Utility_scale_no_tracking_RG2_Y-2050
+  GNR_PV-Utility_scale_no_tracking_RG3_Y-2050
+  GNR_PV-Utility_scale_tracking_RG1_Y-2020
+  GNR_PV-Utility_scale_tracking_RG2_Y-2020
+  GNR_PV-Utility_scale_tracking_RG3_Y-2020
+  GNR_PV-Utility_scale_tracking_RG1_Existing
+  GNR_PV-Utility_scale_tracking_RG2_Existing
+  GNR_PV-Utility_scale_tracking_RG3_Existing
+  GNR_PV-Utility_scale_tracking_RG1_Y-2030
+  GNR_PV-Utility_scale_tracking_RG2_Y-2030
+  GNR_PV-Utility_scale_tracking_RG3_Y-2030
+  GNR_PV-Utility_scale_tracking_RG1_Y-2040
+  GNR_PV-Utility_scale_tracking_RG2_Y-2040
+  GNR_PV-Utility_scale_tracking_RG3_Y-2040
+  GNR_PV-Utility_scale_tracking_RG1_Y-2050
+  GNR_PV-Utility_scale_tracking_RG2_Y-2050
+  GNR_PV-Utility_scale_tracking_RG3_Y-2050
+/;
+SCALAR GRENEW_CUR 'EUR2016 to EUR2012' /1.022/;
+GDATA(GRENEW_EUR2016,'GDINVCOST0') = GDATA(GRENEW_EUR2016,'GDINVCOST0')/GRENEW_CUR;
+GDATA(GRENEW_EUR2016,'GDOMFCOST0') = GDATA(GRENEW_EUR2016,'GDOMFCOST0')/GRENEW_CUR;
+GDATA(GRENEW_EUR2016,'GDOMVCOST0') = GDATA(GRENEW_EUR2016,'GDOMVCOST0')/GRENEW_CUR;
+GDATA(GRENEW_EUR2016,'GDOMVCOSTIN') = GDATA(GRENEW_EUR2016,'GDOMVCOSTIN')/GRENEW_CUR;
